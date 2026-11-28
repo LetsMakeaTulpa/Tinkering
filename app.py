@@ -1,11 +1,23 @@
-from flask import Flask
+import json
+from pathlib import Path
+
+from flask import Flask, jsonify
 
 app = Flask(__name__)
+
+ABANDONED_DATA = json.loads(
+    Path(__file__).with_name("abandoned_buildings.json").read_text(encoding="utf-8")
+)
 
 
 @app.route("/")
 def hello():
     return "Hello, World!"
+
+
+@app.route("/abandoned")
+def abandoned():
+    return jsonify(ABANDONED_DATA)
 
 
 if __name__ == "__main__":

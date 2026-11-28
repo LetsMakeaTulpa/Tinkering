@@ -1,0 +1,816 @@
+{
+  "source": "https://lucasigel.com/abandoned",
+  "title": "Every Abandoned Building in San Francisco",
+  "summary": {
+    "total": 613,
+    "civilian_private_with_vacancy_complaints": 492,
+    "federal_military_off_tax_roll": 22,
+    "derelict_orphan_structures": 71,
+    "recent_blight_dbi_2025_plus": 28,
+    "vacant_storefront_only": 56,
+    "city_managed_underused": 4
+  },
+  "methodology": "Building outlines are SF's LiDAR footprints. A building is flagged abandoned if the assessor calls its parcel a \"vacant lot\" while a footprint still stands on it, or if it has >=2 vacancy / blight complaints filed since 2023. Per-building granularity from joining SF's address dataset.",
+  "buildings": [
+    {
+      "address": "1706 35th AV",
+      "house": true,
+      "area_m2": 112,
+      "height_m": 5.6,
+      "complaints": 29,
+      "complaints_active": 0
+    },
+    {
+      "address": "1750 Market ST",
+      "house": false,
+      "area_m2": 1069,
+      "height_m": null,
+      "complaints": 21,
+      "complaints_active": 1
+    },
+    {
+      "address": "443 Balboa ST",
+      "house": false,
+      "area_m2": 411,
+      "height_m": 4.7,
+      "complaints": 18,
+      "complaints_active": 7
+    },
+    {
+      "address": "2601 24th ST",
+      "house": false,
+      "area_m2": 501,
+      "height_m": 8.2,
+      "complaints": 15,
+      "complaints_active": 2
+    },
+    {
+      "address": "2511 24th ST",
+      "house": false,
+      "area_m2": 322,
+      "height_m": 9.0,
+      "complaints": 13,
+      "complaints_active": 0
+    },
+    {
+      "address": "1943 Ocean AV",
+      "house": false,
+      "area_m2": 229,
+      "height_m": 6.3,
+      "complaints": 13,
+      "complaints_active": 9
+    },
+    {
+      "address": "1435 San Bruno AV",
+      "house": false,
+      "area_m2": 603,
+      "height_m": 5.3,
+      "complaints": 12,
+      "complaints_active": 5
+    },
+    {
+      "address": "1125 Potrero AV",
+      "house": true,
+      "area_m2": 97,
+      "height_m": 7.7,
+      "complaints": 12,
+      "complaints_active": 3
+    },
+    {
+      "address": "3432 Mission ST",
+      "house": false,
+      "area_m2": 125,
+      "height_m": 9.3,
+      "complaints": 11,
+      "complaints_active": 7
+    },
+    {
+      "address": "12 Valencia ST",
+      "house": false,
+      "area_m2": 1148,
+      "height_m": 14.3,
+      "complaints": 10,
+      "complaints_active": 1
+    },
+    {
+      "address": "517 Columbus AV",
+      "house": false,
+      "area_m2": 978,
+      "height_m": 12.4,
+      "complaints": 10,
+      "complaints_active": 3
+    },
+    {
+      "address": "4550 3rd ST",
+      "house": false,
+      "area_m2": 335,
+      "height_m": 8.8,
+      "complaints": 9,
+      "complaints_active": 3
+    },
+    {
+      "address": "1878 Market ST",
+      "house": false,
+      "area_m2": 276,
+      "height_m": 16.5,
+      "complaints": 9,
+      "complaints_active": 8
+    },
+    {
+      "address": "1399 Plymouth AV",
+      "house": true,
+      "area_m2": 274,
+      "height_m": 4.9,
+      "complaints": 9,
+      "complaints_active": 4
+    },
+    {
+      "address": "2600 Bryant ST",
+      "house": false,
+      "area_m2": 259,
+      "height_m": 9.0,
+      "complaints": 9,
+      "complaints_active": 0
+    },
+    {
+      "address": "2374 Mission ST",
+      "house": false,
+      "area_m2": 208,
+      "height_m": 5.4,
+      "complaints": 9,
+      "complaints_active": 1
+    },
+    {
+      "address": "6299 3rd ST",
+      "house": false,
+      "area_m2": 197,
+      "height_m": 5.2,
+      "complaints": 9,
+      "complaints_active": 6
+    },
+    {
+      "address": "2614 Sacramento ST",
+      "house": false,
+      "area_m2": 155,
+      "height_m": 8.5,
+      "complaints": 9,
+      "complaints_active": 0
+    },
+    {
+      "address": "331 Shields ST",
+      "house": true,
+      "area_m2": 151,
+      "height_m": 4.5,
+      "complaints": 9,
+      "complaints_active": 2
+    },
+    {
+      "address": "1056 Potrero AV",
+      "house": false,
+      "area_m2": 89,
+      "height_m": 9.3,
+      "complaints": 9,
+      "complaints_active": 5
+    },
+    {
+      "address": "2639 24th ST",
+      "house": false,
+      "area_m2": 233,
+      "height_m": 12.9,
+      "complaints": 8,
+      "complaints_active": 3
+    },
+    {
+      "address": "2675 Folsom ST",
+      "house": false,
+      "area_m2": 155,
+      "height_m": 3.0,
+      "complaints": 8,
+      "complaints_active": 7
+    },
+    {
+      "address": "351 9th ST",
+      "house": false,
+      "area_m2": 921,
+      "height_m": 10.8,
+      "complaints": 7,
+      "complaints_active": 0
+    },
+    {
+      "address": "2708 24th ST",
+      "house": false,
+      "area_m2": 646,
+      "height_m": 9.5,
+      "complaints": 7,
+      "complaints_active": 0
+    },
+    {
+      "address": "783 Columbus AV",
+      "house": false,
+      "area_m2": 355,
+      "height_m": 10.8,
+      "complaints": 7,
+      "complaints_active": 0
+    },
+    {
+      "address": "722 Columbus AV",
+      "house": false,
+      "area_m2": 340,
+      "height_m": 8.0,
+      "complaints": 7,
+      "complaints_active": 2
+    },
+    {
+      "address": "70 Liebig ST",
+      "house": true,
+      "area_m2": 121,
+      "height_m": 6.0,
+      "complaints": 7,
+      "complaints_active": 7
+    },
+    {
+      "address": "469 Harkness AV",
+      "house": true,
+      "area_m2": 112,
+      "height_m": 4.1,
+      "complaints": 7,
+      "complaints_active": 7
+    },
+    {
+      "address": "2689 23rd AV",
+      "house": true,
+      "area_m2": 110,
+      "height_m": 6.7,
+      "complaints": 7,
+      "complaints_active": 3
+    },
+    {
+      "address": "309 Rutledge ST",
+      "house": true,
+      "area_m2": 103,
+      "height_m": 6.3,
+      "complaints": 7,
+      "complaints_active": 5
+    },
+    {
+      "address": "5240 Geary BL",
+      "house": false,
+      "area_m2": 2257,
+      "height_m": 9.1,
+      "complaints": 6,
+      "complaints_active": 3
+    },
+    {
+      "address": "255 Shipley ST",
+      "house": false,
+      "area_m2": 740,
+      "height_m": 4.6,
+      "complaints": 6,
+      "complaints_active": 2
+    },
+    {
+      "address": "704 Larkin ST",
+      "house": false,
+      "area_m2": 401,
+      "height_m": 26.2,
+      "complaints": 6,
+      "complaints_active": 5
+    },
+    {
+      "address": "5147 3rd ST",
+      "house": false,
+      "area_m2": 325,
+      "height_m": 6.9,
+      "complaints": 6,
+      "complaints_active": 1
+    },
+    {
+      "address": "1300 Rhode Island ST",
+      "house": false,
+      "area_m2": 234,
+      "height_m": 8.0,
+      "complaints": 6,
+      "complaints_active": 1
+    },
+    {
+      "address": "2401 24th ST",
+      "house": false,
+      "area_m2": 223,
+      "height_m": 9.6,
+      "complaints": 6,
+      "complaints_active": 2
+    },
+    {
+      "address": "1100 Taraval ST",
+      "house": false,
+      "area_m2": 209,
+      "height_m": 6.5,
+      "complaints": 6,
+      "complaints_active": 4
+    },
+    {
+      "address": "6245 3rd ST",
+      "house": false,
+      "area_m2": 186,
+      "height_m": 7.7,
+      "complaints": 6,
+      "complaints_active": 3
+    },
+    {
+      "address": "270 Rolph ST",
+      "house": true,
+      "area_m2": 166,
+      "height_m": 6.3,
+      "complaints": 6,
+      "complaints_active": 3
+    },
+    {
+      "address": "1 Majestic AV",
+      "house": true,
+      "area_m2": 141,
+      "height_m": 6.5,
+      "complaints": 6,
+      "complaints_active": 6
+    },
+    {
+      "address": "1408 19th AV",
+      "house": true,
+      "area_m2": 113,
+      "height_m": 8.1,
+      "complaints": 6,
+      "complaints_active": 6
+    },
+    {
+      "address": "1742 47th AV",
+      "house": true,
+      "area_m2": 76,
+      "height_m": 5.4,
+      "complaints": 6,
+      "complaints_active": 6
+    },
+    {
+      "address": "1231 Market ST",
+      "house": false,
+      "area_m2": 4123,
+      "height_m": 31.3,
+      "complaints": 5,
+      "complaints_active": 3
+    },
+    {
+      "address": "2369 Mission ST",
+      "house": false,
+      "area_m2": 1214,
+      "height_m": 11.9,
+      "complaints": 5,
+      "complaints_active": 2
+    },
+    {
+      "address": "1760 Ocean AV",
+      "house": false,
+      "area_m2": 1155,
+      "height_m": 9.7,
+      "complaints": 5,
+      "complaints_active": 1
+    },
+    {
+      "address": "936 Mission ST",
+      "house": false,
+      "area_m2": 756,
+      "height_m": 16.4,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "484 Haight ST",
+      "house": false,
+      "area_m2": 502,
+      "height_m": 5.0,
+      "complaints": 5,
+      "complaints_active": 2
+    },
+    {
+      "address": "98 Broad ST",
+      "house": false,
+      "area_m2": 308,
+      "height_m": 4.5,
+      "complaints": 5,
+      "complaints_active": 1
+    },
+    {
+      "address": "2966 24th ST",
+      "house": false,
+      "area_m2": 243,
+      "height_m": 6.0,
+      "complaints": 5,
+      "complaints_active": 3
+    },
+    {
+      "address": "3410 26th ST",
+      "house": false,
+      "area_m2": 233,
+      "height_m": 8.9,
+      "complaints": 5,
+      "complaints_active": 5
+    },
+    {
+      "address": "3308 Geary BL",
+      "house": false,
+      "area_m2": 226,
+      "height_m": 9.1,
+      "complaints": 5,
+      "complaints_active": 2
+    },
+    {
+      "address": "20 Wentworth PL",
+      "house": false,
+      "area_m2": 222,
+      "height_m": 12.0,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "3001 Jackson ST",
+      "house": true,
+      "area_m2": 218,
+      "height_m": 11.7,
+      "complaints": 5,
+      "complaints_active": 1
+    },
+    {
+      "address": "198 Castro ST",
+      "house": false,
+      "area_m2": 197,
+      "height_m": 11.9,
+      "complaints": 5,
+      "complaints_active": 3
+    },
+    {
+      "address": "4018 24th ST",
+      "house": false,
+      "area_m2": 191,
+      "height_m": 9.8,
+      "complaints": 5,
+      "complaints_active": 1
+    },
+    {
+      "address": "883 Sutter ST",
+      "house": false,
+      "area_m2": 182,
+      "height_m": 5.9,
+      "complaints": 5,
+      "complaints_active": 2
+    },
+    {
+      "address": "2832 24th ST",
+      "house": false,
+      "area_m2": 154,
+      "height_m": 7.6,
+      "complaints": 5,
+      "complaints_active": 0
+    },
+    {
+      "address": "143 Jules AV",
+      "house": true,
+      "area_m2": 138,
+      "height_m": 6.0,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "2410 24th ST",
+      "house": false,
+      "area_m2": 138,
+      "height_m": 8.8,
+      "complaints": 5,
+      "complaints_active": 0
+    },
+    {
+      "address": "2400 24th ST",
+      "house": false,
+      "area_m2": 134,
+      "height_m": 11.1,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "2835 Octavia ST",
+      "house": false,
+      "area_m2": 130,
+      "height_m": 9.5,
+      "complaints": 5,
+      "complaints_active": 0
+    },
+    {
+      "address": "1748 Oakdale AV",
+      "house": true,
+      "area_m2": 122,
+      "height_m": 8.3,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "1946 46th AV",
+      "house": true,
+      "area_m2": 122,
+      "height_m": 5.7,
+      "complaints": 5,
+      "complaints_active": 2
+    },
+    {
+      "address": "313 Shotwell ST",
+      "house": true,
+      "area_m2": 120,
+      "height_m": 6.1,
+      "complaints": 5,
+      "complaints_active": 1
+    },
+    {
+      "address": "1200 Vermont ST",
+      "house": false,
+      "area_m2": 116,
+      "height_m": 6.8,
+      "complaints": 5,
+      "complaints_active": 1
+    },
+    {
+      "address": "257 Justin DR",
+      "house": true,
+      "area_m2": 109,
+      "height_m": 6.1,
+      "complaints": 5,
+      "complaints_active": 2
+    },
+    {
+      "address": "422 Clipper ST",
+      "house": true,
+      "area_m2": 105,
+      "height_m": 8.6,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "2970 24th ST",
+      "house": false,
+      "area_m2": 95,
+      "height_m": 7.9,
+      "complaints": 5,
+      "complaints_active": 4
+    },
+    {
+      "address": "186 Wilson ST",
+      "house": true,
+      "area_m2": 93,
+      "height_m": 7.4,
+      "complaints": 5,
+      "complaints_active": 5
+    },
+    {
+      "address": "140 Valmar TR",
+      "house": true,
+      "area_m2": 77,
+      "height_m": 5.8,
+      "complaints": 5,
+      "complaints_active": 0
+    },
+    {
+      "address": "3132 Clement ST",
+      "house": false,
+      "area_m2": 3742,
+      "height_m": 5.7,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "745 Clement ST",
+      "house": false,
+      "area_m2": 1038,
+      "height_m": 12.6,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "2050 Van Ness AV",
+      "house": false,
+      "area_m2": 962,
+      "height_m": 7.8,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "667 Folsom ST",
+      "house": false,
+      "area_m2": 903,
+      "height_m": 5.9,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "1051 Market ST",
+      "house": false,
+      "area_m2": 839,
+      "height_m": 25.9,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "1638 Powell ST",
+      "house": false,
+      "area_m2": 775,
+      "height_m": 12.6,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "1177 Harrison ST",
+      "house": false,
+      "area_m2": 688,
+      "height_m": 9.6,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "1004 Guerrero ST",
+      "house": false,
+      "area_m2": 667,
+      "height_m": 11.4,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "2109 Market ST",
+      "house": false,
+      "area_m2": 551,
+      "height_m": 10.9,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "555 Eddy ST",
+      "house": false,
+      "area_m2": 538,
+      "height_m": 15.5,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "1925 Leavenworth ST",
+      "house": false,
+      "area_m2": 525,
+      "height_m": 8.0,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "5205 3rd ST",
+      "house": false,
+      "area_m2": 483,
+      "height_m": 4.5,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "2645 Mission ST",
+      "house": false,
+      "area_m2": 465,
+      "height_m": 11.8,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "3390 18th ST",
+      "house": false,
+      "area_m2": 452,
+      "height_m": 12.2,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "474 Ofarrell ST",
+      "house": false,
+      "area_m2": 446,
+      "height_m": 5.0,
+      "complaints": 4,
+      "complaints_active": 4
+    },
+    {
+      "address": "731 Larkin ST",
+      "house": false,
+      "area_m2": 420,
+      "height_m": 7.1,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "757 Larkin ST",
+      "house": false,
+      "area_m2": 379,
+      "height_m": 25.4,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "60 Jones ST",
+      "house": false,
+      "area_m2": 311,
+      "height_m": 7.7,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "2135 Buchanan ST",
+      "house": false,
+      "area_m2": 298,
+      "height_m": 6.1,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "2975 Mission ST",
+      "house": false,
+      "area_m2": 281,
+      "height_m": 5.9,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "1467 Pine ST",
+      "house": false,
+      "area_m2": 276,
+      "height_m": 9.3,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "307 Balboa ST",
+      "house": false,
+      "area_m2": 233,
+      "height_m": 10.7,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "2869 24th ST",
+      "house": false,
+      "area_m2": 230,
+      "height_m": 12.0,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "2455 Jackson ST",
+      "house": false,
+      "area_m2": 213,
+      "height_m": 13.3,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "66 Rondel PL",
+      "house": true,
+      "area_m2": 197,
+      "height_m": 6.3,
+      "complaints": 4,
+      "complaints_active": 4
+    },
+    {
+      "address": "974 Geneva AV",
+      "house": false,
+      "area_m2": 192,
+      "height_m": 4.8,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "2979 24th ST",
+      "house": false,
+      "area_m2": 180,
+      "height_m": 8.9,
+      "complaints": 4,
+      "complaints_active": 0
+    },
+    {
+      "address": "4110 Geary BL",
+      "house": false,
+      "area_m2": 177,
+      "height_m": 8.6,
+      "complaints": 4,
+      "complaints_active": 2
+    },
+    {
+      "address": "3979 17th ST",
+      "house": false,
+      "area_m2": 165,
+      "height_m": 10.2,
+      "complaints": 4,
+      "complaints_active": 1
+    },
+    {
+      "address": "1400 Post ST",
+      "house": false,
+      "area_m2": 159,
+      "height_m": 11.5,
+      "complaints": 4,
+      "complaints_active": 4
+    }
+  ]
+}
