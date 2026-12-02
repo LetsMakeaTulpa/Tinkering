@@ -20,4 +20,4 @@ The app binds to `0.0.0.0` and respects the `PORT` environment variable (default
 ### Endpoints
 
 - `GET /` — `Hello, World!`
-- `GET /abandoned` — JSON data on abandoned buildings in San Francisco, sourced from <https://lucasigel.com/abandoned> (see `abandoned_buildings.json`): headline counts, methodology, and the per-building list (address, area, height, vacancy/blight complaints).
+- `GET /abandoned` — JSON data on abandoned buildings in San Francisco, sourced from <https://lucasigel.com/abandoned> (see `abandoned_buildings.json`): headline counts (613 total), methodology, and the full per-building list the site boards (656 rows: address, class, parcel, area, height, vacancy/blight complaints, use class).
