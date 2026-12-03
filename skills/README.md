@@ -22,6 +22,7 @@ conditions explicitly.
 | `image-prompt-engineering` | Prompt craft: subject/scene/style/lighting/camera structure, iteration discipline |
 | `image-edit-pipeline` | Multi-step edit chains: outpaint, background swap, erase, enhance, upscale |
 | `huggingface-image-gen` | Free no-key generation via Hugging Face Spaces (FLUX, SDXL, RMBG, Real-ESRGAN) |
+| `identity-anchored-image-editing` | Character consistency: reference-anchored edits + pixel-verified skin tone + deterministic tone-map correction |
 
 The last three are also published to the Mistral skill registry (workspace skills
 `image-prompt-engineering`, `image-edit-pipeline`, `huggingface-image-gen`).
