@@ -1,6 +1,12 @@
 # Tinkering
 Nope
 
+## Skills & resources collections
+
+`skills/` contains curated GitHub repository collections (12 categories, 758 repos)
+plus `skills/INSTALLED.md` documenting what was installed and verified in this
+environment. See `skills/README.md` for the index.
+
 ## Flask Hello, World!
 
 A minimal Flask web app that serves `Hello, World!` on the root URL (`/`).
