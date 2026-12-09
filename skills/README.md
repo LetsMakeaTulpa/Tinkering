@@ -15,4 +15,6 @@ Curated GitHub repository collections, organized by category.
 - [RAG, retrieval, embeddings, evaluation](rag-retrieval.md) — 39 repos
 - [Search engines & search infrastructure](search-engines.md) — 38 repos
 
+- [GitHub sweep: vibe/agent/LLM skills (2026-12-09)](vibe-agent-skills-sweep.md) — ~90 curated finds
+
 **Total: 758 repositories across 12 categories.**
