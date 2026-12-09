@@ -17,4 +17,6 @@ Curated GitHub repository collections, organized by category.
 
 - [GitHub sweep: vibe/agent/LLM skills (2026-12-09)](vibe-agent-skills-sweep.md) — ~90 curated finds
 
+- [Locally installed agent-skill packs (22 packs, ~14k SKILL.md)](LOCAL-SKILL-PACKS.md)
+
 **Total: 758 repositories across 12 categories.**
