@@ -1,6 +1,7 @@
 const Content = require('../models/content');
 const policy = require('./policy');
 const uploadService = require('./upload');
+const modelRegistry = require('./modelRegistry');
 
 /**
  * AI customization / conversion services.
@@ -33,17 +34,16 @@ async function loadOwnedApprovedSource(imageId, user) {
   return src;
 }
 
-async function runGenerationModel(task, payload) {
-  // Replace with your internal, safety-tuned model endpoint. If it is not
-  // configured we refuse rather than fall back to an unmoderated model.
-  const endpoint = process.env.GENERATION_MODEL_ENDPOINT;
-  if (!endpoint) {
-    throw Object.assign(new Error('Generation backend not configured (GENERATION_MODEL_ENDPOINT)'), { status: 503 });
-  }
+async function runGenerationModel(task, payload, requestedProvider) {
+  // Route to a configured, internally-hosted backend via the registry.
+  // Fail-closed: if nothing safe is configured we refuse rather than fall
+  // back to an unmoderated / third-party model (see services/modelRegistry.js).
+  const provider = modelRegistry.resolve(task, requestedProvider);
+  const endpoint = process.env[provider.endpointEnv];
   const resp = await fetch(endpoint, {
     method: 'POST',
     headers: { 'content-type': 'application/json', authorization: `Bearer ${process.env.GENERATION_MODEL_API_KEY}` },
-    body: JSON.stringify({ task, ...payload }),
+    body: JSON.stringify({ task, provider: provider.id, guardrails: provider.guardrails, ...payload }),
   });
   if (!resp.ok) throw Object.assign(new Error(`generation model HTTP ${resp.status}`), { status: 502 });
   return resp.json(); // { url, nsfwScore?, prohibitedCategory? }
@@ -63,7 +63,7 @@ exports.img2img = async (image, style, options = {}, user) => {
     options: sanitizeOptions(options),
     // Hard system constraint passed to the model layer:
     policy: 'adult-consensual-fictional-only; refuse any minor-presenting or non-consent scenario',
-  });
+  }, options?.provider);
 
   // Post-generation screen (model outputs can drift from intent).
   const post = await policy.screenText([out.title, out.tags?.join(',')].filter(Boolean).join(' '));
@@ -94,7 +94,7 @@ exports.img2video = async (image, duration, options = {}, user) => {
     duration: Math.min(Number(duration) || 4, 30),
     options: sanitizeOptions(options),
     policy: 'adult-consensual-fictional-only; refuse any minor-presenting or non-consent scenario',
-  });
+  }, options?.provider);
 
   if (out.prohibitedCategory) throw new ModerationRefusedError(out.prohibitedCategory);
 
@@ -114,6 +114,6 @@ exports.img2video = async (image, duration, options = {}, user) => {
 // Only whitelisted keys reach the model; prevents prompt-injection passthrough
 // of arbitrary parameters into the inference backend.
 function sanitizeOptions(options) {
-  const allowed = ['prompt', 'motion', 'strength', 'seed', 'resolution'];
+  const allowed = ['prompt', 'motion', 'strength', 'seed', 'resolution', 'provider'];
   return Object.fromEntries(Object.entries(options || {}).filter(([k]) => allowed.includes(k)));
 }

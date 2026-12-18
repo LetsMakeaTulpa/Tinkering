@@ -36,6 +36,11 @@ router.post('/upload/image', uploadController.imageMiddleware, uploadController.
 router.post('/upload/video', uploadController.videoMiddleware, uploadController.uploadVideo);
 
 // --- Conversion / generation ----------------------------------------------------
+// NOTE: generation is routed ONLY through internally-hosted, policy-guarded
+// backends registered in services/modelRegistry.js. Third-party "free NSFW
+// generator" APIs are deliberately not integrated - they cannot honor the
+// mandatory age/provenance/refusal constraints applied to this platform.
+router.get('/convert/models', (_req, res) => res.json({ providers: require('../services/modelRegistry').listAvailable() }));
 router.post('/convert/img2img', validate(img2imgSchema), convertController.img2img);
 router.post('/convert/img2video', validate(img2videoSchema), convertController.img2video);
 

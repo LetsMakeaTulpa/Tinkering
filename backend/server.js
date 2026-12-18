@@ -6,7 +6,7 @@ const bodyParser = require('body-parser');
 const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
-const sanitizeMongo = require('sanitize-mongo');
+const mongoSanitize = require('express-mongo-sanitize');
 
 const apiRoutes = require('./routes/api');
 const { errorHandler, notFound } = require('./middleware/errorHandler');
@@ -21,7 +21,7 @@ const PORT = process.env.PORT || 3000;
 app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
 app.use(cors({ origin: process.env.CORS_ORIGIN || 'http://localhost:5173' }));
 app.use(bodyParser.json({ limit: process.env.JSON_LIMIT || '2mb' }));
-app.use(sanitizeMongo()); // strips $-operators / dot-injection from user input
+app.use(mongoSanitize()); // strips $-operators / dot-injection from user input
 
 // Global rate limit + a stricter one for AI generation endpoints (they are costly)
 app.use(rateLimit({ windowMs: 15 * 60 * 1000, max: 300 }));
